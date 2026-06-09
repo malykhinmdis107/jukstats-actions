@@ -1,0 +1,12 @@
+{
+  "name": "jukstats-actions",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "update-marks": "node scripts/update-marks.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "node-fetch": "^3.3.2"
+  }
+}
